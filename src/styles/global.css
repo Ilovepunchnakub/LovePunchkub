@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Prompt', sans-serif;
+  background: #f0f2f5;
+  color: #555;
+}
+
+h1, h2, h3, h4 {
+  color: #1a1a2e;
+  font-weight: 700;
+}
+
+code, pre, .code-font {
+  font-family: 'Fira Code', monospace;
+}

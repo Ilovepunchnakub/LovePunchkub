@@ -1,0 +1,11 @@
+.neu-card {
+  border-radius: 24px;
+  background: #f8f9fa;
+  box-shadow: 9px 9px 18px #d7dae0, -9px -9px 18px #ffffff;
+}
+
+.neu-inset {
+  border-radius: 18px;
+  background: #f8f9fa;
+  box-shadow: inset 6px 6px 12px #d7dae0, inset -6px -6px 12px #ffffff;
+}
